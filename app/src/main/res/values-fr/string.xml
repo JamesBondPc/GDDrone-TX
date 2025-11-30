@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Propel 1850</string>
+
+    <!--setting-->
+
+    <string name="PARAMETERS_SETTINGS">RÉGLAGE DES PARAMÈTRES</string>
+    <string name="Auto_save_fine_tune_parameters">SAUVEGARDE AUTOMATIQUE DES PARAMÈTRES</string>
+
+    <string name="Reset_fine_tune_parameters">RÉINITIALISER LES PARAMÈTRES</string>
+    <string name="INTERFACE_SETTINGS">RÉGLAGE DE L’INTERFACE</string>
+
+    <string name="Right_hand_mode">INTERFACE À DROITE</string>
+    <string name="Preview_720P">PRÉVISUALISER EN 720P</string>
+
+    <string name="Reset_parameters">Réinitialiser les paramètres</string>
+    <string name="Camera_settings">PARAMÈTRES DE LA CAMÉRA</string>
+</resources>

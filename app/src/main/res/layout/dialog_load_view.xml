@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    android:id="@+id/dialog_view"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center">
+
+    <FrameLayout
+        xmlns:android="http://schemas.android.com/apk/res/android"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/common_bg"
+        >
+    </FrameLayout>
+
+    <com.apextoyscn.gd145.views.LoadView
+        android:id="@+id/load_img"
+        android:layout_width="@dimen/gif_width_dimen"
+        android:layout_height="@dimen/gif_height_dimen"
+        android:layout_gravity="center"
+        android:scaleType="fitCenter"/>
+
+</FrameLayout>
